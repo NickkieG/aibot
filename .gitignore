@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+openkey.env
+# Virtual environments
+.venv
+.env
+openkey.env
